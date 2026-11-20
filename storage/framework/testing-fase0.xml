@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="23" assertions="135" errors="0" failures="0" skipped="0" time="1.735781">
+    <testsuite name="Tests\Feature\MecanicoPuroTest" file="tests\Feature\MecanicoPuroTest.php" tests="5" assertions="24" errors="0" failures="0" skipped="0" time="0.819997">
+      <testcase name="it redirige al mecánico puro a órdenes después del login" file="tests\Feature\MecanicoPuroTest.php::it redirige al mecánico puro a órdenes después del login" class="Tests\Feature\MecanicoPuroTest" classname="Tests.Feature.MecanicoPuroTest" assertions="3" time="0.625358"/>
+      <testcase name="it forbids dashboard access for a mechanic-only user" file="tests\Feature\MecanicoPuroTest.php::it forbids dashboard access for a mechanic-only user" class="Tests\Feature\MecanicoPuroTest" classname="Tests.Feature.MecanicoPuroTest" assertions="1" time="0.051460"/>
+      <testcase name="it lets a mechanic-only user open órdenes and vehículos" file="tests\Feature\MecanicoPuroTest.php::it lets a mechanic-only user open órdenes and vehículos" class="Tests\Feature\MecanicoPuroTest" classname="Tests.Feature.MecanicoPuroTest" assertions="2" time="0.059586"/>
+      <testcase name="it denies amount visibility through the policy" file="tests\Feature\MecanicoPuroTest.php::it denies amount visibility through the policy" class="Tests\Feature\MecanicoPuroTest" classname="Tests.Feature.MecanicoPuroTest" assertions="4" time="0.041238"/>
+      <testcase name="it shares esSoloMecanico on the órdenes page" file="tests\Feature\MecanicoPuroTest.php::it shares esSoloMecanico on the órdenes page" class="Tests\Feature\MecanicoPuroTest" classname="Tests.Feature.MecanicoPuroTest" assertions="14" time="0.042355"/>
+    </testsuite>
+    <testsuite name="Tests\Feature\BusquedaTest" file="tests\Feature\BusquedaTest.php" tests="4" assertions="8" errors="0" failures="0" skipped="0" time="0.147270">
+      <testcase name="it redirects guests away from the search endpoint" file="tests\Feature\BusquedaTest.php::it redirects guests away from the search endpoint" class="Tests\Feature\BusquedaTest" classname="Tests.Feature.BusquedaTest" assertions="2" time="0.028255"/>
+      <testcase name="it rejects a search with fewer than two characters" file="tests\Feature\BusquedaTest.php::it rejects a search with fewer than two characters" class="Tests\Feature\BusquedaTest" classname="Tests.Feature.BusquedaTest" assertions="3" time="0.044916"/>
+      <testcase name="it returns an empty list when there are no masters yet" file="tests\Feature\BusquedaTest.php::it returns an empty list when there are no masters yet" class="Tests\Feature\BusquedaTest" classname="Tests.Feature.BusquedaTest" assertions="2" time="0.036639"/>
+      <testcase name="it returns 404 for an unknown search resource" file="tests\Feature\BusquedaTest.php::it returns 404 for an unknown search resource" class="Tests\Feature\BusquedaTest" classname="Tests.Feature.BusquedaTest" assertions="1" time="0.037459"/>
+    </testsuite>
+    <testsuite name="Tests\Feature\DashboardTallerTest" file="tests\Feature\DashboardTallerTest.php" tests="2" assertions="28" errors="0" failures="0" skipped="0" time="0.081833">
+      <testcase name="it renders the taller dashboard without a team prefix" file="tests\Feature\DashboardTallerTest.php::it renders the taller dashboard without a team prefix" class="Tests\Feature\DashboardTallerTest" classname="Tests.Feature.DashboardTallerTest" assertions="18" time="0.042701"/>
+      <testcase name="it keeps the selected taller in the query string" file="tests\Feature\DashboardTallerTest.php::it keeps the selected taller in the query string" class="Tests\Feature\DashboardTallerTest" classname="Tests.Feature.DashboardTallerTest" assertions="10" time="0.039131"/>
+    </testsuite>
+    <testsuite name="Tests\Feature\DashboardTest" file="tests\Feature\DashboardTest.php" tests="6" assertions="54" errors="0" failures="0" skipped="0" time="0.265633">
+      <testcase name="guests are redirected to the login page" file="tests\Feature\DashboardTest.php::guests are redirected to the login page" class="Tests\Feature\DashboardTest" classname="Tests.Feature.DashboardTest" assertions="2" time="0.037022"/>
+      <testcase name="authenticated users can visit the dashboard" file="tests\Feature\DashboardTest.php::authenticated users can visit the dashboard" class="Tests\Feature\DashboardTest" classname="Tests.Feature.DashboardTest" assertions="1" time="0.040003"/>
+      <testcase name="dashboard includes pending invitations for the authenticated user" file="tests\Feature\DashboardTest.php::dashboard includes pending invitations for the authenticated user" class="Tests\Feature\DashboardTest" classname="Tests.Feature.DashboardTest" assertions="19" time="0.047962"/>
+      <testcase name="dashboard does not include accepted invitations" file="tests\Feature\DashboardTest.php::dashboard does not include accepted invitations" class="Tests\Feature\DashboardTest" classname="Tests.Feature.DashboardTest" assertions="10" time="0.051220"/>
+      <testcase name="dashboard excludes expired invitations without deleting them" file="tests\Feature\DashboardTest.php::dashboard excludes expired invitations without deleting them" class="Tests\Feature\DashboardTest" classname="Tests.Feature.DashboardTest" assertions="11" time="0.044305"/>
+      <testcase name="dashboard does not include or delete other users invitations" file="tests\Feature\DashboardTest.php::dashboard does not include or delete other users invitations" class="Tests\Feature\DashboardTest" classname="Tests.Feature.DashboardTest" assertions="11" time="0.045122"/>
+    </testsuite>
+    <testsuite name="Tests\Feature\Auth\AuthenticationTest" file="tests\Feature\Auth\AuthenticationTest.php" tests="6" assertions="21" errors="0" failures="0" skipped="0" time="0.421048">
+      <testcase name="login screen can be rendered" file="tests\Feature\Auth\AuthenticationTest.php::login screen can be rendered" class="Tests\Feature\Auth\AuthenticationTest" classname="Tests.Feature.Auth.AuthenticationTest" assertions="1" time="0.030995"/>
+      <testcase name="login screen includes team invitation context" file="tests\Feature\Auth\AuthenticationTest.php::login screen includes team invitation context" class="Tests\Feature\Auth\AuthenticationTest" classname="Tests.Feature.Auth.AuthenticationTest" assertions="12" time="0.038484"/>
+      <testcase name="users can authenticate using the login screen" file="tests\Feature\Auth\AuthenticationTest.php::users can authenticate using the login screen" class="Tests\Feature\Auth\AuthenticationTest" classname="Tests.Feature.Auth.AuthenticationTest" assertions="3" time="0.037509"/>
+      <testcase name="users can not authenticate with invalid password" file="tests\Feature\Auth\AuthenticationTest.php::users can not authenticate with invalid password" class="Tests\Feature\Auth\AuthenticationTest" classname="Tests.Feature.Auth.AuthenticationTest" assertions="1" time="0.234055"/>
+      <testcase name="users can logout" file="tests\Feature\Auth\AuthenticationTest.php::users can logout" class="Tests\Feature\Auth\AuthenticationTest" classname="Tests.Feature.Auth.AuthenticationTest" assertions="3" time="0.045818"/>
+      <testcase name="users are rate limited" file="tests\Feature\Auth\AuthenticationTest.php::users are rate limited" class="Tests\Feature\Auth\AuthenticationTest" classname="Tests.Feature.Auth.AuthenticationTest" assertions="1" time="0.034188"/>
+    </testsuite>
+  </testsuite>
+</testsuites>

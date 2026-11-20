@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="8" assertions="17" errors="0" failures="0" skipped="0" time="0.034312">
+    <testsuite name="Tests\Unit\DineroTest" file="tests\Unit\DineroTest.php" tests="4" assertions="6" errors="0" failures="0" skipped="0" time="0.030003">
+      <testcase name="it suma importes con dos decimales y sin float" file="tests\Unit\DineroTest.php::it suma importes con dos decimales y sin float" class="Tests\Unit\DineroTest" classname="Tests.Unit.DineroTest" assertions="1" time="0.025481"/>
+      <testcase name="it resta importes y reconoce el cero" file="tests\Unit\DineroTest.php::it resta importes y reconoce el cero" class="Tests\Unit\DineroTest" classname="Tests.Unit.DineroTest" assertions="1" time="0.001089"/>
+      <testcase name="it rechaza un importe con más de dos decimales" file="tests\Unit\DineroTest.php::it rechaza un importe con más de dos decimales" class="Tests\Unit\DineroTest" classname="Tests.Unit.DineroTest" assertions="2" time="0.002895"/>
+      <testcase name="it rechaza un texto que no es un monto" file="tests\Unit\DineroTest.php::it rechaza un texto que no es un monto" class="Tests\Unit\DineroTest" classname="Tests.Unit.DineroTest" assertions="2" time="0.000538"/>
+    </testsuite>
+    <testsuite name="Tests\Unit\PermisosTest" file="tests\Unit\PermisosTest.php" tests="4" assertions="11" errors="0" failures="0" skipped="0" time="0.004310">
+      <testcase name="it suma acciones cuando el usuario tiene varios roles" file="tests\Unit\PermisosTest.php::it suma acciones cuando el usuario tiene varios roles" class="Tests\Unit\PermisosTest" classname="Tests.Unit.PermisosTest" assertions="3" time="0.002822"/>
+      <testcase name="it oculta importes si falta admin, administración o jefe de taller" file="tests\Unit\PermisosTest.php::it oculta importes si falta admin, administración o jefe de taller" class="Tests\Unit\PermisosTest" classname="Tests.Unit.PermisosTest" assertions="3" time="0.000524"/>
+      <testcase name="it marca mecánico puro sólo cuando todos los roles son mecánico" file="tests\Unit\PermisosTest.php::it marca mecánico puro sólo cuando todos los roles son mecánico" class="Tests\Unit\PermisosTest" classname="Tests.Unit.PermisosTest" assertions="3" time="0.000516"/>
+      <testcase name="it deja la contabilidad fuera del mecánico puro" file="tests\Unit\PermisosTest.php::it deja la contabilidad fuera del mecánico puro" class="Tests\Unit\PermisosTest" classname="Tests.Unit.PermisosTest" assertions="2" time="0.000447"/>
+    </testsuite>
+  </testsuite>
+</testsuites>
